@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mộc Studio — Vật dụng bền đẹp cho nếp sống thường ngày</title>
+  <meta name="description" content="Mộc Studio — đồ gốm, gỗ, vải lanh và mây đan thủ công. Thiết kế giản dị, chất liệu chọn lọc, tạo tác có câu chuyện.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#products">Bỏ qua đến sản phẩm</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Mộc Studio — về đầu trang">
+        <span class="brand-name">MỘC</span>
+        <span class="brand-sub">STUDIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a class="is-active" href="#products">Sản phẩm</a>
+        <a href="#story">Câu chuyện</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+
+      <form class="search" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">Tìm sản phẩm</label>
+        <input id="searchInput" type="search" placeholder="Tìm sản phẩm..." autocomplete="off">
+        <button type="submit">Tìm</button>
+      </form>
+
+      <button class="cart-link" id="cartButton" aria-haspopup="dialog" aria-controls="cartDrawer">
+        Giỏ mô phỏng <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Bộ sưu tập mùa thu">
+      <svg class="hero-art" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#5f7550" stroke-width="1.1">
+          <circle cx="500" cy="320" r="86" opacity=".30"/>
+          <circle cx="500" cy="320" r="152" opacity=".20"/>
+          <circle cx="500" cy="320" r="218" opacity=".13"/>
+          <path d="M500 190c42 26 66 70 66 130s-24 104-66 130" opacity=".28"/>
+        </g>
+      </svg>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Bộ sưu tập mùa thu</p>
+        <h1>Vật dụng bền đẹp cho nếp sống thường ngày.</h1>
+        <p class="hero-sub">Thiết kế giản dị <span class="dot" aria-hidden="true">·</span> Chất liệu chọn lọc <span class="dot" aria-hidden="true">·</span> Tạo tác có câu chuyện</p>
+        <a class="btn btn-primary" href="#products">Xem sản phẩm</a>
+      </div>
+    </section>
+
+    <nav class="breadcrumb" aria-label="Bạn đang ở">
+      <a href="#top">Trang chủ</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span aria-current="page">Đồ dùng</span>
+    </nav>
+
+    <section class="catalog" id="products" aria-label="Sản phẩm">
+      <aside class="sidebar">
+        <div class="panel">
+          <h2 class="panel-title">Danh mục</h2>
+          <div class="category-list" id="categoryList" role="group" aria-label="Lọc theo danh mục"></div>
+        </div>
+
+        <div class="panel panel-note">
+          <p class="note-eyebrow">Tư vấn chọn đồ</p>
+          <p class="note-text">Chưa chắc món nào hợp với không gian của bạn? Đội ngũ Mộc Studio sẵn lòng gợi ý.</p>
+          <a class="note-link" href="#contact">Nhắn cho studio <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+
+      <div class="catalog-main">
+        <div class="section-head reveal">
+          <h2 class="section-title">Lựa chọn của chúng tôi</h2>
+          <p class="result-info" id="resultInfo" aria-live="polite"></p>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <p class="empty-title">Chưa tìm thấy món đồ phù hợp</p>
+          <p class="empty-text">Thử một từ khoá khác, hoặc xem toàn bộ bộ sưu tập.</p>
+          <button class="btn btn-ghost" id="resetFilters" type="button">Xoá bộ lọc</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-label="Câu chuyện của Mộc Studio">
+      <div class="story-inner">
+        <figure class="story-media reveal">
+          <img src="assets/studio.png" alt="Đôi tay nghệ nhân đang tạo hình chiếc bình gốm trên bàn xoay" loading="lazy">
+          <figcaption>Xưởng gốm Mộc — Bình Thạnh, TP.HCM</figcaption>
+        </figure>
+
+        <div class="story-copy reveal">
+          <p class="eyebrow">Câu chuyện của chúng tôi</p>
+          <h2>Từ xưởng nhỏ đến bàn ăn nhà bạn.</h2>
+          <p>Mộc Studio bắt đầu năm 2016 với một chiếc bàn xoay đặt ở góc sân. Chúng tôi tin rằng những món đồ dùng hằng ngày xứng đáng được làm cẩn thận — đủ bền để theo bạn nhiều năm, đủ đẹp để bạn muốn giữ lại.</p>
+          <p>Mỗi sản phẩm đi qua bàn tay của những nghệ nhân địa phương, từ khâu chọn đất, nung men đến may từng đường chỉ lanh. Vì vậy, mỗi món đồ đều mang những dấu vết nhỏ, không lặp lại — và đó là điều chúng tôi yêu nhất.</p>
+
+          <dl class="story-stats">
+            <div>
+              <dt>Năm thành lập</dt>
+              <dd>2016</dd>
+            </div>
+            <div>
+              <dt>Nghệ nhân đồng hành</dt>
+              <dd>12</dd>
+            </div>
+            <div>
+              <dt>Chất liệu tự nhiên</dt>
+              <dd>100%</dd>
+            </div>
+          </dl>
+
+          <a class="story-link" href="#contact">Ghé thăm xưởng của chúng tôi <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promises" aria-label="Cam kết của Mộc Studio">
+      <div class="promises-inner">
+        <article class="promise">
+          <span class="promise-index">01</span>
+          <h3>Làm thủ công</h3>
+          <p>Từng món đồ được tạo tác bằng tay, không sản xuất hàng loạt.</p>
+        </article>
+        <article class="promise">
+          <span class="promise-index">02</span>
+          <h3>Chất liệu tự nhiên</h3>
+          <p>Gốm, gỗ, lanh và mây — chọn lọc kỹ, an toàn khi sử dụng.</p>
+        </article>
+        <article class="promise">
+          <span class="promise-index">03</span>
+          <h3>Bền theo năm tháng</h3>
+          <p>Thiết kế tối giản để món đồ đẹp hơn cùng thời gian.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top">
+          <span class="brand-name">MỘC</span>
+          <span class="brand-sub">STUDIO</span>
+        </a>
+        <p class="footer-desc">Đồ dùng thủ công cho nếp sống thường ngày. Làm tại TP.HCM, gửi đi khắp Việt Nam.</p>
+        <address class="footer-contact">
+          <p>91/7 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM</p>
+          <p><a href="mailto:xuong@mocstudio.vn">xuong@mocstudio.vn</a> · <a href="tel:+842838888816">028 3888 8816</a></p>
+          <p>Thứ 2 – Thứ 7 · 9:00 – 18:00</p>
+        </address>
+      </div>
+
+      <nav class="footer-col" aria-label="Mua sắm">
+        <h3>Mua sắm</h3>
+        <ul>
+          <li><a href="#products">Đồ gốm</a></li>
+          <li><a href="#products">Gỗ &amp; mây</a></li>
+          <li><a href="#products">Vải dệt</a></li>
+          <li><a href="#products">Ánh sáng</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Studio">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="#story">Câu chuyện</a></li>
+          <li><a href="#story">Nghệ nhân</a></li>
+          <li><a href="#story">Nhật ký xưởng</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-news">
+        <h3>Lá thư từ xưởng</h3>
+        <p>Mỗi tháng một lần: món đồ mới, chuyện nghề và lời khuyên chọn đồ bền đẹp.</p>
+        <form class="news-form" id="newsForm">
+          <label class="sr-only" for="newsEmail">Email của bạn</label>
+          <input id="newsEmail" type="email" placeholder="Email của bạn" required>
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Mộc Studio. Trang web mô phỏng cho mục đích trình diễn.</p>
+      <p class="footer-socials">
+        <a href="#top">Instagram</a>
+        <a href="#top">Pinterest</a>
+        <a href="#top">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <header class="drawer-head">
+      <div>
+        <p class="drawer-eyebrow">Giỏ mô phỏng</p>
+        <h2 id="drawerTitle">Món đồ của bạn</h2>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Đóng giỏ hàng">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <footer class="drawer-foot" id="cartFoot">
+      <p class="drawer-ship">Miễn phí giao hàng cho đơn từ 1.000.000 ₫</p>
+      <div class="drawer-subtotal">
+        <span>Tạm tính</span>
+        <strong id="cartSubtotal">0 ₫</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button">Thanh toán mô phỏng</button>
+      <p class="drawer-note">Đây là giỏ hàng mô phỏng — chưa có giao dịch thật nào được thực hiện.</p>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
